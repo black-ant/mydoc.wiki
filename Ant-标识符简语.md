@@ -24,8 +24,8 @@ SM 静态方法
 
 -> 内部运行逻辑
 -> 1 内部有序运行逻辑
-B-> 逻辑boolean 判断(B->)
-E-> else 逻辑
+IF-> 逻辑boolean 判断(B->)
+ELSE-> else 逻辑
 FOR-> for 循环
 - 正常逻辑
 ? 对上一句的作用解释
